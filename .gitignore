@@ -1,0 +1,8 @@
+.env
+session.json
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
